@@ -1,0 +1,1 @@
+# camilamarianarosa-An-lise-de-Desmatamento-Rond-nia-1992-2020-ArcGIS-Pro-
